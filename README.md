@@ -1,4 +1,4 @@
-<h1 align="center">network-topology-diagrams</h1>
+<h1 align="center">easyTopos</h1>
 
 <p align="center">
   <b>Draw clean, Cisco-style network diagrams from a few lines of text.</b><br>
@@ -38,8 +38,8 @@ You need two free tools (check with `node --version` and `python3 --version`):
 <summary><b>Linux / macOS</b></summary>
 
 ```sh
-git clone https://github.com/lurkzies/network-topology-diagrams.git
-cd network-topology-diagrams
+git clone https://github.com/lurkzies/easyTopos.git
+cd easyTopos
 npm install        # downloads the renderer (about 150 MB, includes a headless browser)
 ```
 </details>
@@ -48,8 +48,8 @@ npm install        # downloads the renderer (about 150 MB, includes a headless b
 <summary><b>Windows (PowerShell)</b></summary>
 
 ```powershell
-git clone https://github.com/lurkzies/network-topology-diagrams.git
-cd network-topology-diagrams
+git clone https://github.com/lurkzies/easyTopos.git
+cd easyTopos
 npm install
 ```
 

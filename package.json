@@ -1,5 +1,5 @@
 {
-  "name": "network-topology-diagrams",
+  "name": "easytopos",
   "version": "0.1.0",
   "private": true,
   "description": "Cisco-style network diagrams from plain Mermaid sources",
